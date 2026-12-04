@@ -12,14 +12,11 @@ labels:
   - React
 ---
 
-
-## Behind the Dashboard
-
 An important aspect of building a successful web application is not just writing code but figuring out how to organize it so everything works together. This became clearer as I began working on the final project of ICS 314, where my teammates and I are working on a web application named Manoa Maintenance. Our application was made with students in mind, aiming to help spread awareness of maintenance problems around the UH Manoa campus. I mostly worked on implementing the User Dashboard page, which helped me understand how design patterns are used in real applications.
 
 ## Blueprint Behind the Dashboard
 
-Design patterns are reusable approaches to issues in software development. So instead of creating a new solution each time an issue pops up, software developers can follow approaches that have already been used by others. A design pattern that relates to our project is Model-View-Controller (MVC), which separates an application into three main responsibilities: managing data, displaying information, and connecting the two together. 
+Design patterns are reusable approaches to issues in software development. So instead of creating a new solution each time an issue pops up, software developers can follow approaches that have already been used by others. A design pattern that relates to our project is Model-View-Controller (MVC), which separates an application into three main responsibilities: managing data (Model), displaying information (View), and connecting the two together (Controller. 
 
 <img src="../img/dash.png" class="img-fluid rounded w-100">
 
