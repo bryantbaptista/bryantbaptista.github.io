@@ -17,11 +17,11 @@ labels:
 
 An important aspect of building a successful web application is not just writing code but figuring out how to organize it so everything works together. This became clearer as I began working on the final project of ICS 314, where my teammates and I are working on a web application named Manoa Maintenance. Our application was made with students in mind, aiming to help spread awareness of maintenance problems around the UH Manoa campus. I mostly worked on implementing the User Dashboard page, which helped me understand how design patterns are used in real applications.
 
-## The Pattern Behind the Pixels
-
-<img src="../img/dash.png" class="img-fluid rounded w-100">
+## Blueprint Behind the Dashboard
 
 Design patterns are reusable approaches to issues in software development. So instead of creating a new solution each time an issue pops up, software developers can follow approaches that have already been used by others. A design pattern that relates to our project is Model-View-Controller (MVC), which separates an application into three main responsibilities: managing data, displaying information, and connecting the two together. 
+
+<img src="../img/dash.png" class="img-fluid rounded w-100">
 
 While implementing the dashboard for Manoa Maintenance, I worked with a structure that follows the MVC principles. The model is represented by the PostgreSQL database and Prisma models, where our information about maintenance reports are stored. The view is the dashboard interface built with Next.js and React, displaying information through summary cards and tables. The controller-like logic is handled by Next.js server-side code, which checks the logged-in user's session and utilizes Prisma to retrieve the correct information from the database.
 
