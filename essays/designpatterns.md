@@ -19,7 +19,7 @@ An important aspect of building a successful web application is not just writing
 
 ## The Pattern Behind the Pixels
 
-<img width="300px" class="rounded float-start pe-4" src="../img/dash.png">
+<img src="../img/dash.png" class="img-fluid rounded w-100">
 
 Design patterns are reusable approaches to issues in software development. So instead of creating a new solution each time an issue pops up, software developers can follow approaches that have already been used by others. A design pattern that relates to our project is Model-View-Controller (MVC), which separates an application into three main responsibilities: managing data, displaying information, and connecting the two together. 
 
