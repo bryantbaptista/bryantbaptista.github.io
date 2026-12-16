@@ -36,6 +36,8 @@ I used ChatGPT for essays to help organize ideas, check for major grammar and sp
 
 ### 5. Final project
 
+<img src="../img/finaldashboard_m3.png" class="img-fluid rounded w-100">
+
 For my final project, Manoa Maintenance, I used ChatGPT throughout its entire development, from brainstorming ideas, organizing documentation, managing GitHub repositories, implementing features, and working through application testing. It was particularly useful for the final project since it involved a large codebase with multiple people contributing. ChatGPT helped me confirm that changes that I made would not interfere with my teammate's work. 
 
 One area where ChatGPT saved a lot of time was implementing and troubleshooting the Playwright tests. Since I was unfamiliar with automated testing, I used ChatGPT to help write test cases, understand tests, and determine how to actually verify application features. I provided ChatGPT existing code, test results, and outputs from the terminal so that it could suggest the appropriate changes. Of course, ChatGPT could not guarantee that tests would pass, and I still needed to run the tests locally and examine the results.
