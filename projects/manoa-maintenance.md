@@ -29,7 +29,7 @@ As a member of the team, my contributions were:
 - Developed the dashboard page, where users can see every report that they submitted as well as their favorited ones.
 
 <div class="text-center p-4">
-  <img width="500px" src="../img/finaldashboard_m3.png" class="img-thumbnail" >
+  <img width="900px" src="../img/finaldashboard_m3.png" class="img-thumbnail" >
 </div>
 
 - Developed an interactive campus map that allows users to visualize the locations of reported maintenance issues across campus.
@@ -37,13 +37,13 @@ As a member of the team, my contributions were:
 - Implemented additional filtering functionality for the campus map to exclude reports marked as resolved and only show active reports.
 
 <div class="text-center p-4">
-  <img width="500px" src="../img/finalmap_m3.png" class="img-thumbnail" >
+  <img width="900px" src="../img/finalmap_m3.png" class="img-thumbnail" >
 </div>
 
 - Developed the feedback page, allowing users to provide feedback and suggest improvements to Manoa Maintenance. Users can choose to provide their name and email or remain anonymous, and their responses will be sent to my email inbox for review.
 
 <div class="text-center p-4">
-  <img width="500px" src="../img/feedback.png" class="img-thumbnail" >
+  <img width="900px" src="../img/feedback.png" class="img-thumbnail" >
 </div>
 
 - Developed automated end-to-end tests using Playwright to verify the functionality of every page and identify potential issues.
