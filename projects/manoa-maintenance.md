@@ -34,7 +34,7 @@ As a member of the team, my contributions were:
 
 - Developed an interactive campus map that allows users to visualize the locations of reported maintenance issues across campus.
 
-- Implemented additional filtering functionality for the campus map to exclude reports marked as resolve and only show active reports.
+- Implemented additional filtering functionality for the campus map to exclude reports marked as resolved and only show active reports.
 
 <div class="text-center p-4">
   <img width="500px" src="../img/finalmap_m3.png" class="img-thumbnail" >
