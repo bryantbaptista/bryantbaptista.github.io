@@ -18,7 +18,7 @@ summary: "Manoa Maintenance is a web application designed to help University of 
 
 When a user opens Manoa Maintenance, they are greeted with a landing page. Through the navbar, they can navigate to a submit a report page, browse reports, dashboard page, campus map page, and a feedback page. When making a report, users select the location and add a description and image of the broken facility. The report will then be displayed on the browse page for other students to see. Admin accounts can change the status of reports and remove any spam.
 
-We built Manoa Maintenance using Next.js, React, and TypeScript. The application stores its data in PostgreSQL and uses Prisma to interact with the database. We also used Leaflet and React Leaflet to implement an interactive campus map, Bootstrap and React Bootstrap to develop the user interface, and Playwright for automated testing. The live application is deployed on Vercel.
+We built Manoa Maintenance using Next.js, React, and TypeScript. The application stores its data in PostgreSQL and uses Prisma to interact with the database. We also used Leaflet and React Leaflet to implement an interactive campus map, Bootstrap and React Bootstrap to create a consistent user interface including a navbar, and Playwright for automated testing. The live application is deployed on Vercel.
 
 More information on Manoa Maintenance can be found on our project's [home page](https://manoa-maintenance.github.io/).
 
