@@ -18,57 +18,57 @@ The AI tool that I used the most in ICS 314 was Open AI's ChatGPT. One way I lik
 
 ## II. Personal Experience with AI
 
-### Experience quizzes e.g. E18
+### 1. Experience quizzes
 
 Throughout the course, I used ChatGPT to assist with the experience assignments. I would provide the assignment instructions and work through each step one at a time with Chat GPT assisting. For example, in E53: Digits, Part 5, which involved adding notes to contacts in the Digits application, I used ChatGPT to help modify the Prisma schema, create React components, and implement database migrations. ChatGPT was useful for explaining concepts and "why" I had to change certain lines of code.
 
-### Practice quizzes
+### 2. Practice quizzes
 
 In the practice quizzes I used ChatGPT to help me become more familiar with the types of tasks that were likely to appear in quizzes. I asked it to demonstrate how to implement features, which helped me become familiar with common patterns and procedures. Overall, using ChatGPT was useful for becoming more comfortable with the steps involved in modifying applications. 
 
-### Quizzes
+### 3. Quizzes
 
 For quizzes, ChatGPT was useful for quickly understanding instructions and preparing the development environment to help save time. For example during the Next.js 1 Quiz, I used ChatGPT to help create a private GitHub repository and configure the Next.js application template based on the instructions. 
 
-### Essays
+### 4. Essays
 
 I used ChatGPT for essays to help organize ideas, check for major grammar and spelling errors, and making sure my final draft met the required submission requirements. For this very essay, I used ChatGPT to recap the times where I utilized it and provide the exact assignment names. This was much easier than trying to remember specific examples from memory for a class that started in August.
 
-### Final project
+### 5. Final project
 
 For my final project, Manoa Maintenance, I used ChatGPT throughout its entire development, from brainstorming ideas, organizing documentation, managing GitHub repositories, implementing features, and working through application testing. It was particularly useful for the final project since it involved a large codebase with multiple people contributing. ChatGPT helped me confirm that changes that I made would not interfere with my teammate's work. 
 
 One area where ChatGPT saved a lot of time was implementing and troubleshooting the Playwright tests. Since I was unfamiliar with automated testing, I used ChatGPT to help write test cases, understand tests, and determine how to actually verify application features. I provided ChatGPT existing code, test results, and outputs from the terminal so that it could suggest the appropriate changes. Of course, ChatGPT could not guarantee that tests would pass, and I still needed to run the tests locally and examine the results.
 
-### Learning a concept / tutorial
+### 6. Learning a concept / tutorial
 
 One thing I really appreciate about AI is how it makes learning new concepts less intimidating. I like how I can tell ChatGPT to stick to one part until I understand it, compared to tutorial websites that show everything at once. One concept I used ChatGPT to help me understand was authentication and authorization in web applications. For example, during the Digits experiences, I used ChatGPT to explain how functions like auth() and loggedInProtectedPage() retrieve user sessions and restrict access to certain pages.
 
-### Answering a question in class or in Discord
+### 7. Answering a question in class or in Discord
 
 I did not answer or ask any questions in class or in the class Discord. However, I believe that using ChatGPT would have been useful for verifying my answers before I post it on Discord.
 
-### Asking or answering a smart-question
+### 8. Asking or answering a smart-question
 
 When asking a question to ChatGPT, I would provide enough context such as relevant code, error messages, and terminal output. Providing specific information helped generate useful responses than simply telling ChatGPT that something was not working.
 
-### Coding example
+### 9. Coding example
 
 I used ChatGPT to provide coding examples when I was unfamiliar with a particular programming concept of function. For example, during the Islands Snow Next.js and Murphy's Next.js assignments, I used ChatGPT to help implement website layouts using React components. These examples helped me understand how navigation bars, footers, and page content could be separated into different files.
 
-### Explaining code
+### 10. Explaining code
 
 ChatGPT was useful for explaining unfamiliar code, especially when working with application templates that already had several files and components. I would provide ChatGPT with an existing file and ask questions about how it works or how I should go about modifying it. For example, while working with the Next.js application template, I provided ChatGPT with files like the layout.tsx, Navbar.tsx, and prisma.config.ts to better understand how they contributed to the application.
 
-### Writing code
+### 11. Writing code
 
 For Manoa Maintenance, I used ChatGPT to identify which files needed to be modified when implementing new features and generate code that would work with the existing application structure. I also used ChatGPT when working with Playwright tests. Rather than manually writing every test from scratch I provided existing tests and application code so ChatGPT could follow the project's established testing structure. Overall, ChatGPT reduced the amount of time spent needing to remember syntax and write repetitive code.
 
-### Documenting code
+### 12. Documenting code
 
 For Manoa Maintenance I used ChatGPT to help organize the project home page and create the developer guide. It was useful for generating and organizing technical instructions that help other developers set up the application without needing assistance. However, I still needed to verify that the instructions were accurate and consistent with our application's configuration.
 
-### Quality assurance
+### 13. Quality assurance
 
 ChatGPT was very useful for quality assurance throughout ICS 314. I used it to identify errors, troubleshoot problems, review code, and verify that the application functioned as intended. When I recieved an error, ChatGPT was able to identify potential causes and recommend solutions based on the existing code  error message. 
 
@@ -76,7 +76,7 @@ One common example was fixing ESLint errors throughout the experience assignment
 
 I also used ChatGPT to help with understanding continuous integration (CI) failures on GitHub. When I started to receive notifications about unsuccessful workflow runs, I would provide ChatGPT with screenshots and ask "should i be worried." This helped me understand the importance of automated checks and why an application functioning locally did not necessarily mean that it satisfied all code quality requirements.
 
-### Other uses in ICS 314
+### 14. Other uses in ICS 314
 
 Other uses for AI in ICS 314 was managing Git and GitHub. I used ChatGPT to help create repositories, create and merge branches, stage files, and commit changes to GitHub. I provided the output of git status to ChatGPT so it could determine the current state of my repository and recommend the appropriate commands, which was useful when working with multiple branches.
 
