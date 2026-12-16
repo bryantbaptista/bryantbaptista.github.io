@@ -18,7 +18,7 @@ summary: "Manoa Maintenance is a web application designed to help University of 
 
 When a user opens Manoa Maintenance, they are greeted with a landing page. Through the navbar, they can navigate to a submit a report page, browse reports, dashboard page, campus map page, and a feedback page. When making a report, users select the location and add a description and image of the broken facility. The report will then be displayed on the browse page for other students to see. Admin accounts can change the status of reports and remove any spam.
 
-We built Manoa Maintenance using Next.js, React, and TypeScript. The application stores its data in PostgreSQL and uses Prisma to interact with the database. We also used Leaflet and React Leaflet to implement an interactive campus map, Bootstrap and React Bootstrap to create a consistent user interface including a navbar, and Playwright for automated testing. The live application is deployed on Vercel.
+We built Manoa Maintenance using Next.js, React, and TypeScript, with PostgreSQL for data storage and Prisma for database management. We also used Leaflet and React Leaflet to implement an interactive campus map, Bootstrap and React Bootstrap to create a consistent user interface including a navbar, and Playwright for automated testing. The live application is deployed on Vercel.
 
 More information on Manoa Maintenance can be found on our project's [home page](https://manoa-maintenance.github.io/).
 
@@ -52,7 +52,9 @@ As a member of the team, my contributions were:
 
 ## My Takeaways
 
-Concepts I have learned while working on Manoa Maintenance include full-stack development, configuration management, agile project management, coding standards, automated testing, and collaborative software development. Through developing the dashboard, interactive campus map, and feedback page, I gained experience with integrating user interfaces with databases and existing application functionality. I also learned how to use external libraries such as Leaflet to implement interactive features that improve the user-friendliness of the website.
+This was my first time developing a functional web application, as well as developing software as part of a team. Although the final project seemed like a daunting task at first, I became more confident as we progressed through each Milestone. 
+
+Concepts I have learned while working on Manoa Maintenance include full-stack development, configuration management, agile project management, coding standards, automated testing, and collaborative software development. Through developing the dashboard, interactive campus map, and feedback page, I gained experience with integrating user interfaces with databases and existing application functionality. I also learned how to use external libraries such as Leaflet to implement interactive features that improve the user-friendliness of the website. 
 
 Working alongside three other teammates taught me the importance of version control and organization. By using GitHub Issues, project boards, and branches, I was able to impalement and test features without interfering with my teammates' work. Additionally, I gained experience with quality assurance using ESLint and Playwright testing. Overall, this project made me appreciate the entire software development process, starting from initial planning, to implementation, and finally deployment. 
  
