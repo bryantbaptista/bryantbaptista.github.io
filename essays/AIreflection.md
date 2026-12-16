@@ -52,7 +52,7 @@ I did not answer or ask any questions in class or in the class Discord. However,
 
 When asking a question to ChatGPT, I would provide enough context such as relevant code, error messages, and terminal output. Providing specific information helped generate useful responses than simply telling ChatGPT that something was not working.
 
-### Coding example e.g. “give an example of using Underscore .pluck”
+### Coding example
 
 I used ChatGPT to provide coding examples when I was unfamiliar with a particular programming concept of function. For example, during the Islands Snow Next.js and Murphy's Next.js assignments, I used ChatGPT to help implement website layouts using React components. These examples helped me understand how navigation bars, footers, and page content could be separated into different files.
 
@@ -68,7 +68,7 @@ For Manoa Maintenance, I used ChatGPT to identify which files needed to be modif
 
 For Manoa Maintenance I used ChatGPT to help organize the project home page and create the developer guide. It was useful for generating and organizing technical instructions that help other developers set up the application without needing assistance. However, I still needed to verify that the instructions were accurate and consistent with our application's configuration.
 
-### Quality assurance e.g. “What’s wrong with this code <code here>” or “Fix the ESLint errors in <code here>”
+### Quality assurance
 
 ChatGPT was very useful for quality assurance throughout ICS 314. I used it to identify errors, troubleshoot problems, review code, and verify that the application functioned as intended. When I recieved an error, ChatGPT was able to identify potential causes and recommend solutions based on the existing code  error message. 
 
@@ -76,13 +76,13 @@ One common example was fixing ESLint errors throughout the experience assignment
 
 I also used ChatGPT to help with understanding continuous integration (CI) failures on GitHub. When I started to receive notifications about unsuccessful workflow runs, I would provide ChatGPT with screenshots and ask "should i be worried." This helped me understand the importance of automated checks and why an application functioning locally did not necessarily mean that it satisfied all code quality requirements.
 
-### Other uses in ICS 314 not listed
+### Other uses in ICS 314
 
 Other uses for AI in ICS 314 was managing Git and GitHub. I used ChatGPT to help create repositories, create and merge branches, stage files, and commit changes to GitHub. I provided the output of git status to ChatGPT so it could determine the current state of my repository and recommend the appropriate commands, which was useful when working with multiple branches.
 
 I also used ChatGPT to troubleshoot development environments. Since I was using Windows and PowerShell, some commands did not work directly on my computer. For example, when installing PostgreSQL, I encountered problems accessing the psql command. ChatGPT helped me use the correct executable path and work through PowerShell errors.
 
-## III. Impact on Learning and Understanding:
+## III. Impact on Learning and Understanding
 
 Incorporation of AI was very useful to my learning in ICS 314. It was able to provide immediate assistance whenever I had doubts with unfamiliar concepts or technical problems. ChatGPT made learning unfamiliar technologies like Next.js, Prisma, PostgreSQL, and Playwright more manageable.
 
@@ -90,7 +90,7 @@ Additionally, ChatGPT helped me understand the relationships between different p
 
 ChatGPT also influenced my problem-solving abilities. Throughout the semester, I encountered many errors including authentication, database configurations, ESLint, and GitHub. By providing ChatGPT with error messages and examining the suggested solutions, I became more familiar with identifying potential causes of technical problems. Over time, I also became more comfortable interpreting terminal outputs and recognizing errors that I had encountered in previous assignments.
 
-## IV. Practical Applications:
+## IV. Practical Applications
 
 AI has many applications outside of ICS 314. I recently used ChatGPT to create practice tests for my Probability and Statistics exam based on the textbook, course material, and existing study guides. After completing the practice tests, ChatGPT was able to identify my weakest topics that I should focus on the night before the exam. In the end, I felt more comfortable going into the real thing after completing the practice tests made by ChatGPT versus just going through the regular study guides.
 
