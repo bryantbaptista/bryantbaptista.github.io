@@ -3,7 +3,7 @@
     "name": "Bryant Baptista",
     "label": "Student",
     "picture": "https://github.com/bryantbaptista.png",
-    "email": "bryantb44@protonmail.com",
+    "email": "bryantb4@hawaii.edu",
     "phone": "808-726-1638",
     "website": "https://bryantbaptista.github.io",
     "summary": "I am currently a student pursuing a B.S. in Computer Engineering at the University of Hawaii at Manoa. I expect to graduate in Fall 2026.",
@@ -51,7 +51,7 @@
       "website": "",
       "startDate": "2026-08-01",
       "endDate": "Present",
-      "summary": "Part of the Operations Team responsible for preparing offices for FY27",
+      "summary": "Part of the Operations Team responsible for preparing H&R Block offices for the 2027 tax season",
       "highlights": [
         "Install, replace, and configure Windows-based computer hardware and peripherals across multiple office locations, confirming workstation functionality, network connectivity, and running system health checks",
         "Diagnose hardware issues and document incidents, troubleshooting steps, and resolutions within Salesforce case management"
@@ -63,9 +63,9 @@
       "website": "",
       "startDate": "2025-05-01",
       "endDate": "2025-08-01",
-      "summary": "Operations Team Field Engineer for the First Hawaiian Center Cooling Tower and Roof Replacement Project",
+      "summary": "Field Engineer for the First Hawaiian Center Cooling Tower and Roof Replacement Project",
       "highlights": [
-        "Monitored HVAC and electrical infrastructure installation for a replacement project involving exhaust fans, air conditioning units, and cooling towers while ensuring no impact to ongoing building operations",
+        "Monitored HVAC and electrical infrastructure installation for a replacement project involving exhaust fans, air conditioning units, and cooling towers",
         "Created diagrams and material takeoffs for subcontractors using Bluebeam Revu, communicating project material requirements and installation locations",
         "Identified and mitigated job hazards in the field, drafted Requests for Information, and tracked project materials"
       ]
@@ -76,7 +76,7 @@
       "website": "",
       "startDate": "2024-07-01",
       "endDate": "2024-12-01",
-      "summary": "Engineer intern for the estimating department",
+      "summary": "Engineer Intern for the Estimating Department",
       "highlights": [
         "Created material takeoffs for construction project bids using Bluebeam Revu and Microsoft Excel",
         "Reviewed engineering drawings and city and county standard specifications to calculate material quantities for projects"
@@ -88,7 +88,7 @@
       "website": "",
       "startDate": "2023-07-01",
       "endDate": "2023-8-01",
-      "summary": "Technician for a contractor specializing in security systems",
+      "summary": "Summer-hire technician for a contractor specializing in security systems",
       "highlights": [
         "Installed and maintained commercial low-voltage security systems, including Power-over-Ethernet cameras and access control equipment",
         "Performed daily preventative maintenance and troubleshooting of security systems at Tripler Army Medical Center"
