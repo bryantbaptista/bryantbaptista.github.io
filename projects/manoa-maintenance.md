@@ -1,0 +1,46 @@
+---
+layout: project
+type: project
+image: img/maintenance.png"
+title: Manoa-Maintenance
+date: 2026-12-15
+published: true
+labels:
+  - Software Engineering
+  - Web Application Development
+  -Agile Project Management
+summary: "Manoa Maintenance is a web application designed to help University of Hawai'i at Manoa students report and stay informed about nonfunctional campus facilities."
+---
+
+## About the Project
+
+Manoa Maintenance is a web application I developed alongside my ICS 314 teammates [Abigail Butay](https://abbybutay.github.io/), [Justin Camerlingo](https://camerlingo.github.io/), and [Peter Nguyen](https://pkn47.github.io/). The goal of Manoa Maintenance is to provide UH Manoa students a centralized platform to report and locate maintenance issues across campus, such as broken water fountains, vending machines, computers, bathrooms, and sidewalks. The application was developed using Next.js, TypeScript, React, Prisma, and PostgreSQL, Bootstrap 5, Leaflet, and Vercel
+
+## My Contributions
+
+As a member of the team, my contributions to the project included:
+
+- Developed the dashboard page, where users can see every report that they made as well as their favorited ones.
+
+- Developed an interactive campus map that allows users to visualize the locations of reported maintenance issues across campus.
+
+- Implemented additional filtering functionality for the campus map to exclude reports marked as resolved, allowing users to focus on active maintenance issues.
+
+- Developed the feedback page, allowing users to provide feedback and suggest improvements to Manoa Maintenance. Users can choose to provide their name and email or remain anonymous, and their responses will be sent to my email inbox for review.
+
+- Developed automated end-to-end tests using Playwright to verify the functionality of every page and identify potential issues.
+
+- Maintaining the project home page, continuously updating it with new images, descriptions, and milestones as the project progressed.
+
+## My Takeaways
+
+Concepts I have learned while working on Manoa Maintenance include full-stack development, configuration management, agile project management, coding standards, automated testing, and collaborative software development. Through developing the dashboard, interactive campus map, and feedback page, I gained experience with integrating user interfaces with databases and existing application functionality. I also learned how to use external libraries such as Leaflet to implement interactive features that improve the user-friendliness of the website.
+
+Working alongside three other teammates taught me the importance of version control and organization. By using GitHub Issues, project boards, and branches, I was able to impalement and test features without interfering with my teammates' work. Additionally, I gained experience with quality assurance using ESLint and Playwright testing. Overall, this project made me appreciate the entire software development process, starting from initial planning, to implementation, and finally deployment. 
+
+For more information on Manoa Maintenance, the project's home page can be found [here](https://manoa-maintenance.github.io/).
+
+<div class="text-center p-4">
+  <img width="500px" src="../img/finaldashboard_m3.png" class="img-thumbnail" >
+</div>
+ 
