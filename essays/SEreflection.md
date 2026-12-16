@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Software Engineering, Useful or Not?"
+title: "What is Software Engineering Besides Web Development?"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-15
 published: true
