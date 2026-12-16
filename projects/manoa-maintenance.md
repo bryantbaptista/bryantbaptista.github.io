@@ -8,7 +8,7 @@ published: true
 labels:
   - Software Engineering
   - Web Application Development
-  -Agile Project Management
+  - Agile Project Management
 summary: "Manoa Maintenance is a web application designed to help University of Hawai'i at Manoa students report and stay informed about nonfunctional campus facilities."
 ---
 
