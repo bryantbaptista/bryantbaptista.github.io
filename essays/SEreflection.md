@@ -16,9 +16,7 @@ During ICS 314, I learned that software engineering goes beyond the simple idea 
 
 ## Configuration Management
 
-Configuration management is the process of tracking, organizing, and controlling changes to software during its development. Its purpose is to ensure consistency and prevent conflicts, allowing developers to go back to previous versions if needed.
-
-Throughout ICS 314, I gained experience with configuration management by using Git and GitHub. While I have used GitHub in the past, I did not use it to the same scale as I did for ICS 314. During this class, I became more familiar with creating repositories and branches, committing changes, and merging branches. In the beginning, I viewed these procedures as additional steps to submit assignments. However, I eventually realized how important it was while working on our the final project, Manoa Maintenance. Since there were multiple people modifying the same application, creating separate branches allowed us to develop and test features independently and fix any issues before integrating them into the main branch.
+Configuration management is the process of tracking, organizing, and controlling changes to software during its development. Throughout ICS 314, I gained experience with configuration management by using Git and GitHub. While I have used GitHub in the past, I did not use it to the same scale as I did for ICS 314. During this class, I became more familiar with creating repositories and branches, committing changes, and merging branches. In the beginning, I viewed these procedures as additional steps to submit assignments. However, I eventually realized how important it was while working on our final project, Manoa Maintenance. Since there were multiple people modifying the same application, creating separate branches allowed us to develop and test features independently and fix any issues before integrating them into the main branch.
 
 Configuration management can also be applied to projects not involving web applications. One instance I can think of is a robotics class where students work as a team. Each student may be responsible for developing different parts of a robot's software. Version control allows them to modify and test their respective components while keeping a stable version of the overall system untouched. 
 
@@ -26,7 +24,9 @@ Configuration management can also be applied to projects not involving web appli
 
 Agile project management is an approach to managing projects that focuses on collaboration, adaptability, and incremental development. Instead of developing an entire project at once, teams split projects into smaller tasks and adjust workflow based on progress and feedback.
 
-In the final project, we used Issue Driven Project Management which involved creating individual issues to represent tasks that needed to be addressed. During the development of Manoa Maintenance, our team used GitHub issues and project boards containing Todo, In Progress, and Done columns. This allowed us to distribute responsibilities, monitor what each person was working on, and identify incomplete tasks. When I implemented the campus map for Manoa Maintenance, I wanted to improve its user-friendliness by preventing reports that were marked as resolved from being displayed. Rather than implementing every possible feature at once, I could treat this improvement as a separate issue and build upon the existing functionality. 
+In the final project, we used Issue Driven Project Management which involved creating individual issues to represent tasks that needed to be addressed. During the development of Manoa Maintenance, our team used GitHub issues and project boards containing Todo, In Progress, and Done columns. This made it easier for us to see who was working on what and ensured accountability for each task.
+
+When I implemented the campus map for Manoa Maintenance, I wanted to improve its user-friendliness by preventing reports that were marked as resolved from being displayed. Rather than implementing every possible feature at once, I could treat this improvement as a separate issue and build upon the existing functionality. 
 
 <img src="../img/finalmap_m3.png" class="img-fluid rounded w-100">
 
@@ -42,7 +42,7 @@ Coding standards are important in everyday systems that keep us safe. For exampl
 
 ## Conclusion
 
-ICS 314 taught me that software engineering goes beyond developing functional web applications. Configuration management helps maintain reliable systems, agile project management improves team collaboration, and coding standards ensures software quality. Although the specific technologies used in this class may change or be replaced over time, these fundamental principles will remain applicable going into the real-world.
+ICS 314 taught me that software engineering goes beyond developing functional web applications. Configuration management helps maintain reliable systems, agile project management improves team collaboration, and coding standards ensures software quality. While the tools we used in class may change or even be completely replaced in the future, these fundamental principles will still remain applicable going into the real-world.
 
 
 #### Use of AI
