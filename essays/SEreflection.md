@@ -28,7 +28,7 @@ Agile project management is an approach to managing projects that focuses on col
 
 In the final project, we used Issue Driven Project Management which involved creating individual issues to represent tasks that needed to be addressed. During the development of Manoa Maintenance, our team used GitHub issues and project boards containing Todo, In Progress, and Done columns. This allowed us to distribute responsibilities, monitor what each person was working on, and identify incomplete tasks. When I implemented the campus map for Manoa Maintenance, I wanted to improve its user-friendliness by preventing reports that were marked as resolved from being displayed. Rather than implementing every possible feature at once, I could treat this improvement as a separate issue and build upon the existing functionality. 
 
-<img src="../img/finalmap.png" class="img-fluid rounded w-100">
+<img src="../img/finalmap_m3.png" class="img-fluid rounded w-100">
 
 I can use the robotics class example again as a way to use Issue Driven Project Management outside the realm of web application development. A team developing a robot could create separate issues for designing mechanical parts, programming sensors, wiring electronics, and testing functionality. If a component failed during testing, a new issue could be created to investigate the problem. This approach would improve organization, communication, and individual accountability while allowing the team to adapt to unexpected problems during the robot's development.
 
